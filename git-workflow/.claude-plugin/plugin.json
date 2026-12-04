@@ -1,0 +1,8 @@
+{
+  "name": "git-workflow",
+  "description": "Developer-style git workflow for coding agents: main/dev/feature/bugfix branches, fast-forward merges into dev, no pushing, no merging into main, no tags. Checks git state at every prompt.",
+  "author": {
+    "name": "alphacena"
+  },
+  "keywords": ["git", "workflow", "branching"]
+}

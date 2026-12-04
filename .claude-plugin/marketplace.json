@@ -1,0 +1,14 @@
+{
+  "name": "alphacena-skills",
+  "description": "Personal Claude Code plugins",
+  "owner": {
+    "name": "alphacena"
+  },
+  "plugins": [
+    {
+      "name": "git-workflow",
+      "source": "./git-workflow",
+      "description": "Developer-style git workflow for coding agents: main/dev/feature/bugfix branches, fast-forward merges into dev, no pushing, no merging into main."
+    }
+  ]
+}
